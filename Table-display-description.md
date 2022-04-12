@@ -74,6 +74,7 @@ It describes the table view layout.
 | summary? | TSummary | (no summary) | Footer with summary |
 | nopaging? | boolean | false | If *true*, the paging footer is not displayed 
 | nofilter? | boolean | false | if *true*, there is no *filter* entry in the columns header, overwrites the *nofilter* property in the column description
+| nosortr? | boolean | false | if *true*, there is no *sort* button in the columns header, overwrites the *nosort* property in the column description
 
 ## TColumn description
 

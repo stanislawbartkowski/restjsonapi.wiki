@@ -14,7 +14,7 @@ Describes the REST/API calls to deliver the data and the display description
 | onRowClick? | (r: any) => void | | Internal
 | canDisplay? | FCanDisplay | | Internal
 | isCurrentDB? | FIsCurrentDB | | Internal
-| vars? | TRow | | Internal
+| vars? | TRow | | Additional parameters passed to the table, its meaning depends on the context
 | nopaging? | boolean |  false | If *true*, the paging footer is not displayed 
 | restaction? | string | | Internal
 | method? | HTTPMETHOD | GET |  HTTP method for 'list' call. Possible values: GET/PUT/POST/DELETE.

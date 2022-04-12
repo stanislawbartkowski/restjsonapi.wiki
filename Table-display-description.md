@@ -1,8 +1,10 @@
 # General
 
-This form describes the data to deliver the table 
+It describes the 'yaml' data format to deliver and display tables
 
-# RestTableParam, form structure
+## RestTableParam
+
+Describes the REST/API calls to deliver the data and the display description
 
 | Key        | Type           | Default| Description  | Example
 | ------------- |-------------| -----| --- | ------ |
@@ -18,4 +20,13 @@ This form describes the data to deliver the table
 | method? | HTTPMETHOD | GET |  HTTP method for 'list' call. Possible values: GET/PUT/POST/DELETE.
 | upload? | boolean | false | If *true*, the data is uploaded to the server side. Valid only for PUT/POST/DELETE
 | component? | string | | Name of the custom component
+
+## ColumnList
+
+It describes the table view description
+
+| Key        | Type           | Default| Description  | Example
+| ------------- |-------------| -----| --- | ------ |
+| rowkey | number\|string | no default | The 'key' parameter for table rendering
+| header |
 

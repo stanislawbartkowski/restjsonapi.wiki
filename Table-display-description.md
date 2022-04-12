@@ -61,6 +61,7 @@ Example: RestTableParam return from JS method
 
 ## ColumnList
 
+### Format
 It describes the table view layout.
 
 | Key        | Type           | Default| Description  | Example
@@ -75,6 +76,20 @@ It describes the table view layout.
 | nopaging? | boolean | false | If *true*, the paging footer is not displayed 
 | nofilter? | boolean | false | if *true*, there is no *filter* entry in the columns header, overwrites the *nofilter* property in the column description
 | nosortr? | boolean | false | if *true*, there is no *sort* button in the columns header, overwrites the *nosort* property in the column description
+| props | PropsType | | Table properties
+
+### props
+
+https://ant.design/components/table/#API
+
+The following property keys can be used here
+
+| Key | Type |Default | Description 
+| --- | --- | --- | --- |
+| bordered | boolean | false | Whether to table borders
+| showHeader | boolean | true | Whether to show header
+| size | default|middle|small | here small | The size
+
 
 ## TColumn description
 

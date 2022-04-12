@@ -6,7 +6,7 @@ This form describes the table view layout
 
 | Key        | Type           | Description  | Example
 | ------------- |-------------| -----| ------ |
-| list? |  string | | |
+| list? |  string | REST/API to deliver data, maps to 'yaml' file in *restdir* directory, can contain path | |
 | params? | Record<string, FieldValue>
 | listdef? | string
 | onRowClick? | (r: any) => void

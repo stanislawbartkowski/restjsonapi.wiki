@@ -27,6 +27,11 @@ It describes the table view description
 
 | Key        | Type           | Default| Description  | Example
 | ------------- |-------------| -----| --- | ------ |
-| rowkey | number\|string | no default | The 'key' parameter for table rendering
-| header |
+| rowkey? | number\|string | no default | The 'key' parameter for table rendering
+| header? | FormMessage | no header | The table header
+| columns | TColumns[] | | The columns description
+| cards?  | TColumn[] | | The data is displayed as 'Card'
+| extendable? | TAction | | Table row expansion
+| toolbar? | TableToolBar | (no toolbar) |
+| summary? | TSummary |Footer with summary |
 

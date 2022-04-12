@@ -32,6 +32,6 @@ It describes the table view description
 | columns | TColumns[] | | The columns description
 | cards?  | TColumn[] | | The data is displayed as 'Card'
 | extendable? | TAction | (no expansion) | Table row expansion
-| toolbar? | TableToolBar | (no toolbar) |
+| toolbar? | TableToolBar | (no toolbar) | Toolbar and additional actions like "Add new"
 | summary? | TSummary | (no summary) | Footer with summary |
 

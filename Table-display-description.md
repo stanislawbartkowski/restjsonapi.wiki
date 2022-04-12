@@ -15,7 +15,6 @@ Describes the REST/API calls to deliver the data and the display description
 | canDisplay? | FCanDisplay | | Internal
 | isCurrentDB? | FIsCurrentDB | | Internal
 | vars? | TRow | | Additional parameters passed to the table, its meaning depends on the context
-| nopaging? | boolean |  false | If *true*, the paging footer is not displayed 
 | restaction? | string | | Internal
 | method? | HTTPMETHOD | GET |  HTTP method for 'list' call. Possible values: GET/PUT/POST/DELETE.
 | upload? | boolean | false | If *true*, the data is uploaded to the server side. Valid only for PUT/POST/DELETE
@@ -25,7 +24,7 @@ Describes the REST/API calls to deliver the data and the display description
 
 ### Description
 
-Parameters added when *RestTableParam* is used as *Modal*, not from main menu.
+Parameters added when *RestTableParam* is used as *Modal*, not from the main menu.
 
 | Key        | Type           | Description
 | ------------- |-------------| --- | 
@@ -60,14 +59,6 @@ Example: RestTableParam return from JS method
     }
 ```
 
-
-### Format
-Para
-
-| Key        | Type           | Default| Description  | Example
-| ------------- |-------------| -----| --- | ------ |
-|
-
 ## ColumnList
 
 It describes the table view description
@@ -81,4 +72,5 @@ It describes the table view description
 | extendable? | TAction | (no expansion) | Table row expansion
 | toolbar? | TableToolBar | (no toolbar) | Toolbar and additional actions like "Add new"
 | summary? | TSummary | (no summary) | Footer with summary |
+| nopaging? | boolean |  false | If *true*, the paging footer is not displayed 
 

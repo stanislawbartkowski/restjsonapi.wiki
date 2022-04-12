@@ -90,6 +90,12 @@ The following property keys can be used here
 | showHeader | boolean | true | Whether to show header
 | size | default|middle|small | here small | The size
 
+Example:
+```
+props:
+   bordered: true  
+
+```
 
 ## TColumn description
 

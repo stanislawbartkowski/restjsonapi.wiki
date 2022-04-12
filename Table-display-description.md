@@ -21,6 +21,46 @@ Describes the REST/API calls to deliver the data and the display description
 | upload? | boolean | false | If *true*, the data is uploaded to the server side. Valid only for PUT/POST/DELETE
 | component? | string | | Name of the custom component
 
+## ModalListProps
+
+### Description
+
+Parameters added when *RestTableParam* is used as *Modal*, not from main menu.
+
+| Key        | Type           | Description
+| ------------- |-------------| --- | 
+| visible | boolean  | (internal)
+| closeModal | TCloseFunction  | (internal)
+| props | PropsType | Additional properties applied to ModalWindow component hosting the table
+| formprops | PropsType | Additional properties applied to form ModalWindow
+
+### props
+
+https://ant.design/components/modal/#API
+
+The following property keys can be used here
+
+| Key | Type |Default | Description 
+| --- | --- | --- | --- |
+| centered | boolean | false | The windows is displayed in the centre of the screen
+| closable | boolean | true | Close icon (x) is accessible
+| mask | boolean | true | The screen outside modal is masked
+| maskClosable | boolean | (here false) | The dialog is closed automatically when mask is clicked
+| width | string\|number | 1000 | The width of the dialog, can be also a percentage
+
+Example
+```
+ props: 
+   width: 70%
+```  
+
+### Format
+Para
+
+| Key        | Type           | Default| Description  | Example
+| ------------- |-------------| -----| --- | ------ |
+|
+
 ## ColumnList
 
 It describes the table view description

@@ -41,3 +41,20 @@ The localized string table.
 
 Depending on the locale, either 'Cześć, to ja' or 'Hello, I'm here' string is used
 
+### Dynamic message
+```
+ js: J.getmessage
+```
+```JS
+  var J = {
+    getmessage: function(row) {
+       return { message: 'whoami', params:[row.name] }
+```  
+String table
+```
+  en: 
+...
+    whoami: I'm {0}
+    
+```
+The string 'I\'m John' is created.

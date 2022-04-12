@@ -72,7 +72,8 @@ It describes the table view layout.
 | extendable? | TAction | (no expansion) | Table row expansion
 | toolbar? | TableToolBar | (no toolbar) | Toolbar and additional actions like "Add new"
 | summary? | TSummary | (no summary) | Footer with summary |
-| nopaging? | boolean |  false | If *true*, the paging footer is not displayed 
+| nopaging? | boolean | false | If *true*, the paging footer is not displayed 
+| nofilter? | boolean | false | if *true*, there is no *filter* entry in the columns header, overwrites the *nofilter* property in the column description
 
 ## TColumn description
 

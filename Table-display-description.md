@@ -53,6 +53,13 @@ Example
  props: 
    width: 70%
 ```  
+Example: RestTableParam return from JS method
+```JS
+    localeactions : function(row) {
+        return [{ message: 'rozliczenie', vars: row, component:"rozliczenielokalu", props: {width: "70%" }} ]   
+    }
+```
+
 
 ### Format
 Para

@@ -61,7 +61,7 @@ Example: RestTableParam return from JS method
 
 ## ColumnList
 
-It describes the table view description
+It describes the table view layout.
 
 | Key        | Type           | Default| Description  | Example
 | ------------- |-------------| -----| --- | ------ |

@@ -2,7 +2,7 @@
 
 This form describes the data to deliver the table 
 
-# Form structure
+# RestTableParam, form structure
 
 | Key        | Type           | Default| Description  | Example
 | ------------- |-------------| -----| --- | ------ |

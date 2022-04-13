@@ -89,12 +89,19 @@ The following property keys can be used here
 | bordered | boolean | false | Whether to table borders
 | showHeader | boolean | true | Whether to show header
 | size | default|middle|small | here small | The size
+| pagination | (object) |  | Allows setting of the pagination page size. Important: this parameter overwrite 'nopagin' property
 
 Example:
 ```
 props:
    bordered: true  
 
+```
+
+Pagination<br>
+```
+props:
+   pagination: { pageSize : 5 }
 ```
 
 ## TColumn description

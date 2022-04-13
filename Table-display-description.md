@@ -73,10 +73,11 @@ It describes the table view layout.
 | extendable? | TAction | (no expansion) | Table row expansion
 | toolbar? | TableToolBar | (no toolbar) | Toolbar and additional actions like "Add new"
 | summary? | TSummary | (no summary) | Footer with summary |
-| nopaging? | boolean | false | If *true*, the paging footer is not displayed 
+| nopaging? | boolean\|number | false | If *true*, the paging footer is not displayed. If *number*, the pagination footer is displayed only if the number of rows is greater than *number*. The *number* is also a page size.
 | nofilter? | boolean | false | if *true*, there is no *filter* entry in the columns header, overwrites the *nofilter* property in the column description
 | nosortr? | boolean | false | if *true*, there is no *sort* button in the columns header, overwrites the *nosort* property in the column description
-| props | PropsType | | Table properties
+| props? | PropsType | | Table properties
+| pageSize? | number | 20 | Page size. It is overwritten by  *nopaging* property
 
 ### props
 
@@ -89,7 +90,6 @@ The following property keys can be used here
 | bordered | boolean | false | Whether to table borders
 | showHeader | boolean | true | Whether to show header
 | size | default|middle|small | here small | The size
-| pagination | (object) |  | Allows setting of the pagination page size. Important: this parameter overwrite 'nopagin' property
 
 Example:
 ```
@@ -98,11 +98,19 @@ props:
 
 ```
 
-Pagination<br>
+Page size, pagination<br>
+
+No pagination
 ```
-props:
-   pagination: { pageSize : 5 }
+pagination: true
 ```
+
+Pagination footer only displayed if number of rows greater than 10
+
+```
+pagination: 10
+```
+
 
 ## TColumn description
 

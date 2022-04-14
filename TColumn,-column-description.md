@@ -62,3 +62,22 @@ Provides custom value for a column.
 | js? | JS function | Dynamic value, JS function is expected to return ColumnValue format
 | value? | FieldValue | The value
 | FormMessage | | Custom value as localized string
+
+Example:<br>
+There are two columns in the source data: f_debit and f_credit. We want to add a third column with the balance.
+
+```YAML
+columns:
+  - field: f_debit
+    fieldtype: money
+  - field: f_credit
+    fieldtype: money
+  - field: balance
+    fieldtype: money
+    value: 
+      js: W.calcbalance
+```
+```JS
+  calcbalance: function(row) {
+    return { value: (row.f_debit?row.f_debit:0) - (row.f_credit?row.f_credit:0) }
+```

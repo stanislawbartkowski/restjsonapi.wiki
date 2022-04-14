@@ -42,3 +42,14 @@ Additional action applied when specified
 | date | In the column *Search* popup, DatePicker is used
 | money | Always is displayed as aligned to right margin
 | number | InputNumber is used in the *Search* popup
+
+## bagde, TBagde
+
+https://ant.design/components/badge/
+
+| Attributes | Type | Description
+| --- | ------ | ---- |
+| js? | string | If specified, the JS action is called and the result is expected in TBadge format.
+| title | FormMessage | Badge title
+| props | PropsType | Bagde properties
+

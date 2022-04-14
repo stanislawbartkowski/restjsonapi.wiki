@@ -54,3 +54,11 @@ https://ant.design/components/badge/
 | props | PropsType | Bagde properties
 
 ## value, ColumnValue
+
+Provides custom value for a column.
+
+| Attribute | Type | Description |
+|---- | ---- | ---- |
+| js? | JS function | Dynamic value, JS function is expected to return ColumnValue format
+| value? | FieldValue | The value
+| FormMessage | | Custom value as localized string

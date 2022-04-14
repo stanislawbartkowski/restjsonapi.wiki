@@ -50,7 +50,7 @@ https://ant.design/components/badge/
 | Attributes | Type | Description
 | --- | ------ | ---- |
 | js? | string | Dynamic badge specification. If specified, the JS action is called and the result is expected in TBadge format.
-| title | FormMessage | Badge title
+| title | FormMessage | (not working) Badge title
 | props | PropsType | Bagde properties
 
 ## value, ColumnValue

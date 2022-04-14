@@ -58,3 +58,13 @@ String table
     
 ```
 The string 'I\'m John' is created.
+
+# Column/Field type
+
+| Field name | Description
+| --- | ---- |
+| number | JSon number |
+| string | JSon string |
+| date | JSon string as a date, format: YYYY-MM-DD
+| boolean | JSon boolean, true/false
+| money | JSon number always displayed having two digits after decimal point

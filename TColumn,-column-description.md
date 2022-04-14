@@ -53,6 +53,30 @@ https://ant.design/components/badge/
 | title | FormMessage | (not working) Badge title
 | props | PropsType | Bagde properties
 
+*props* contains properties of the badge according to https://ant.design/components/badge/#API
+
+Example:
+Add badge *error* if the balance is less than 0.
+
+```YAML
+columns:
+   - field: balance
+     fieldtype: money
+     badge:
+       js: W.balancebadge
+```
+```JS
+    balancebadge: function(row) {
+        if (row.balance < 0) 
+        return { 
+            props: { status: 'error' } 
+        }
+        return {}
+    }
+```
+
+
+
 ## value, ColumnValue
 
 Provides custom value for a column.

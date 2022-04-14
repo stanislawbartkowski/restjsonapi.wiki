@@ -10,7 +10,7 @@ This page describes the format to display a single column in the table
 | string | JSon string |
 | date | JSon string as a date, format: YYYY-MM-DD
 | boolean | JSon boolean, true/false
-| money "| JSon number always displayed having two digits after decimal point
+| money | JSon number always displayed having two digits after decimal point
 
 
 ## TColumn description

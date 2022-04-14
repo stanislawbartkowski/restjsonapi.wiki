@@ -17,9 +17,9 @@ This page describes the format to display a single column in the table
 
 | Key        | Type           | Default| Description  | Example
 | ------------- |-------------| -----| --- | ------ |
-| field | string | mandatory | | Column identifier in the source data 
-| fieldtype? | FIELDTYPE | string |
-| coltitle? | string |
+| field | string | mandatory |  Column identifier in the source data 
+| fieldtype? | FIELDTYPE | string | 
+| coltitle? | string |  field |The column title as localized string. If not provided, *field* is used as localized string
 | addstyle? | AddStyle
 | props? | PropsType
 | showdetails? | ShowDetails | boolean

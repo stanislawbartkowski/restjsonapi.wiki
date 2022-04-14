@@ -15,8 +15,8 @@ This page describes the format to display a single column in the table
 
 ## TColumn description
 
-| Key        | Type           | Default| Description  | Example
-| ------------- |-------------| -----| --- | ------ |
+| Key        | Type           | Default| Description 
+| ------------- |-------------| -----| --- | 
 | field | string | mandatory |  Column identifier in the source data 
 | fieldtype? | FIELDTYPE | string | 
 | coltitle? | string |  field |The column title as localized string. If not provided, *field* is used as localized string
@@ -24,12 +24,12 @@ This page describes the format to display a single column in the table
 | props? | PropsType
 | showdetails? | ShowDetails \| boolean
 | ident? | string |
-| value? | ColumnValue
+| value? | ColumnValue | Column custom value 
 | tags? | TTags
 | actions? | TActions
 | nofilter? | boolean
 | nosort? | boolean
-| badge?: | TBadge
+| badge?: | TBadge | | 
 | sum? | boolean  
 
 ## fieldtype 
@@ -53,3 +53,4 @@ https://ant.design/components/badge/
 | title | FormMessage | Badge title
 | props | PropsType | Bagde properties
 
+## value, ColumnValue

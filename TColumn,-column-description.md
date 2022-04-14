@@ -33,3 +33,12 @@ This page describes the format to display a single column in the table
 | sum? | boolean  
 
 ## fieldtype 
+
+https://github.com/stanislawbartkowski/restjsonapi/wiki/Misc-formats#columnfield-type
+
+Additional action applied when specified
+| fieldtype | Action
+| --- | ---- |
+| date | In the column *Search* popup, DatePicker is used
+| money | Always is displayed as aligned to right margin
+| number | InputNumber is used in the *Search* popup

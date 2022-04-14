@@ -63,8 +63,8 @@ The string 'I\'m John' is created.
 
 | Field name | Description
 | --- | ---- |
-| number | JSon number |
-| string | JSon string |
-| date | JSon string as a date, format: YYYY-MM-DD
-| boolean | JSon boolean, true/false
-| money | JSon number always displayed having two digits after decimal point
+| number | JSON number |
+| string | JSON string |
+| date | JSON string as a date, format: YYYY-MM-DD
+| boolean | JSON boolean, true/false
+| money | JSON number always displayed having two digits after decimal point

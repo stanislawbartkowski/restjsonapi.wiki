@@ -22,7 +22,7 @@ This page describes the format to display a single column in the table
 | coltitle? | string |  field |The column title as localized string. If not provided, *field* is used as localized string
 | addstyle? | AddStyle
 | props? | PropsType
-| showdetails? | ShowDetails | boolean
+| showdetails? | ShowDetails \| boolean
 | ident? | string |
 | value? | ColumnValue
 | tags? | TTags

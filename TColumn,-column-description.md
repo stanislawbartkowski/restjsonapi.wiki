@@ -31,3 +31,5 @@ This page describes the format to display a single column in the table
 | nosort? | boolean
 | badge?: | TBadge
 | sum? | boolean  
+
+## fieldtype 

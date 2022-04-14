@@ -2,12 +2,23 @@
 
 This page describes the format to display a single column in the table
 
+## Column/Field type
+
+| Field name | Description
+| --- | ---- |
+| number | JSon number |
+| string | JSon string |
+| date | JSon string as a date, format: YYYY-MM-DD
+| boolean | JSon boolean, true/false
+| money "| JSon number always displayed having two digits after decimal point
+
+
 ## TColumn description
 
 | Key        | Type           | Default| Description  | Example
 | ------------- |-------------| -----| --- | ------ |
-| field | string
-| fieldtype? | FIELDTYPE | string
+| field | string | mandatory | | Column identifier in the source data 
+| fieldtype? | FIELDTYPE | string |
 | coltitle? | string |
 | addstyle? | AddStyle
 | props? | PropsType

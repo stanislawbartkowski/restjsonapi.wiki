@@ -105,3 +105,11 @@ columns:
   calcbalance: function(row) {
     return { value: (row.f_debit?row.f_debit:0) - (row.f_credit?row.f_credit:0) }
 ```
+
+Static text, probably not useful, JS script not used
+```YAML
+columns:
+   - field: address
+     value:
+       value: 10 Downing Street
+```

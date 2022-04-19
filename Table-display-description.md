@@ -64,7 +64,7 @@ It describes the table view layout.
 | Key        | Type           | Default| Description  | Example
 | ------------- |-------------| -----| --- | ------ |
 | rowkey? | number\|string | (no rowkey) | The 'key' parameter for table rendering
-| header? | FormMessage | (no header) | The table header, only for *modal*, the header is not displayed for table launched from left menu
+| header? | FormMessage | (no header) | The table header, only for *modal*, the header is not displayed when table is launched from left menu
 | columns | TColumns[] | | The columns description
 | cards?  | TColumn[] | | The data is displayed as 'Card'
 | extendable? | TAction | (no expansion) | Table row expansion

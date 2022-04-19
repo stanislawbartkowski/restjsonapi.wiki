@@ -125,5 +125,20 @@ Localized strings.<br>
   listofunits: List of units
 ```
 
+Dynamic header, using JS script.
+
+```YAML
+  header:
+    js: W.makeheader
+..
+js: js
+```
+```YAML
+var W = {
+   makeheader : function(row,vars) {
+      return { message: "Departments in unit {0}", 
+
+
+
 
 

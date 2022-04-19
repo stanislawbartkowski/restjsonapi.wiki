@@ -133,10 +133,18 @@ Dynamic header, using JS script.
 ..
 js: js
 ```
-```YAML
+```JS
 var W = {
    makeheader : function(row,vars) {
-      return { message: "Departments in unit {0}", 
+      return { message: "departmentsinunits",  params:[vars.unitname]  }
+   }
+```
+Localized string
+```YAML
+
+  departmentsinunits: Departments in unit {0}
+
+```
 
 
 

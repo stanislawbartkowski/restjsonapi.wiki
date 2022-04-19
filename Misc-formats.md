@@ -88,4 +88,10 @@ Used to describe table to display
 | --- | ---- | ---- | ---- |
 | list | string | (mandatory in most cases) | REST/API request in *restdir* directory to bring back data
 | params? | [string|FieldValue | (no params) | Parameters for REST/API *list* call 
+| listdef? | string | *list*if not defined | The table CO
+| vars? | [string|FieldValue] | ( Additional parameters
+| restaction? | string | | Depends on context
+| method? | GET, PUT, POST, DELETE | GET 
+| upload? | boolean true/false | false | Only for PUT, POST and DELETE method, uploads *row/vars* together with the call
+| component? | string | | Use internally defined component
 

@@ -79,3 +79,13 @@ The string 'I\'m John' is created.
 | number | JSON number
 | boolean | JSON boolean, true/false
 | undefined | JSON undefined
+
+# RestTableParam
+
+Used to describe table to display
+
+| Parameter | Type | Default | Description
+| --- | ---- | ---- | ---- |
+| list | string | (mandatory in most cases) | REST/API request in *restdir* directory to bring back data
+| params? | [string|FieldValue | (no params) | Parameters for REST/API *list* call 
+

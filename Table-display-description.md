@@ -107,5 +107,23 @@ Pagination footer only displayed if number of rows greater than 10
 ```
 pagination: 10
 ```
-### 
+### header, the table header
+
+If not defined, the table does not have a header. The header is defined as *FormMessage*.
+
+Example<br>
+
+Static header, the localized text
+
+```YAML
+header:
+  message: listofunits  
+```
+Localized strings.<br>
+```YAML
+  ...
+  listofunits: List of units
+```
+
+
 

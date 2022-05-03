@@ -47,6 +47,7 @@ Properties: id, icon, props
 ## Action description
 
 | Attribute | Format | Default | Action
+| --- | --- | ---- | ---- |
 | listdef? | String, the dialog format | (no dialog) | Modal dialog defined by *listdef* is popping up.
 
 ### listdef
@@ -63,7 +64,3 @@ header :
          type: primary
       listdef: testtable_add
 ```
-```
-
-
-

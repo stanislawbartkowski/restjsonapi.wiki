@@ -191,7 +191,7 @@ Explanation:
   * **props: { width: "70%" }** Additional properties applied to modal windows
 <br>
 
-props, modal window properties
+* props, modal window properties
 
 https://ant.design/components/modal/
 

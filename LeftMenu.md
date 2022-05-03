@@ -62,5 +62,5 @@ menu:
     - id: printcustomers
 ```
 
-After clicking the *customers* item, the REST/API *customer* call is launched and *customer* list definition is used.<br>
+After clicking the *customers* item, the REST/API *customers* call is launched and *customers* list definition is used.<br>
 After clicking the *employees* item, the REST/API *employee* call is launched and *employee* list definition is used.

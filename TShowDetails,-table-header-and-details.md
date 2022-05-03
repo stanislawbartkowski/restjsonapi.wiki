@@ -38,41 +38,20 @@ The *TColumn* describes *DescriptionItem*
 
 List of *ButtonAction*. In *PageHeader* https://ant.design/components/page-header/#API fills the *extra* area.<br>
 
-## Button format
+## Button description
 
-A single *ButtonAction* describes the button and the action performed after clicking.
+https://github.com/stanislawbartkowski/restjsonapi/wiki/Button-description
 
-https://ant.design/components/button/#API
+Properties: id, icon, props
 
-| Attribute | Format | Default | Description
-| ------- | ---------- | ----------- | --------- |
-| id | string | () | Button identified, some *id* are predefined
-| icon | string | if standard *id* is used, the default icon is assigned | Assigns the *icon* property of the button. Only several predefined icons name can be used here 
-| props | PropsType | (no props) Additional property assigned to icon 
+## Action description
 
-### id
+| Attribute | Format | Default | Action
+| listdef? | String, the dialog format | (no dialog) | Modal dialog defined by *listdef* is popping up.
 
-| id | icon |
-| --- | --- |
-| ADD | (add icon) 
-| ACCEPT | (accept icon)
-| CANCEL | (cancel icon)
-| DEL | (delete icon)
-| UPDATE | (update icon)
+### listdef
 
-### icon
-
-https://github.com/stanislawbartkowski/restjsonapi/blob/main/ts/icons.tsx
-
-### props
-
-https://ant.design/components/button/#API
-
-The following properties were tested
-
-| Attribute | Value | Description 
-| --- | --- | --- |
-| type | ghost \| dashed \| link \| text \| default | The shape of the button
+Defines the modal dialog coming up. The *listdef* describes the dialog format.
 
 ### Example
 
@@ -84,15 +63,7 @@ header :
          type: primary
       listdef: testtable_add
 ```
-## Action part
-
-Specifies action related to the button
-
-### listdef
-
-Defines the modal dialog coming up
-
-
+```
 
 
 

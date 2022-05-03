@@ -64,11 +64,11 @@ It describes the table view layout.
 | Key        | Type           | Default| Description  | Example
 | ------------- |-------------| -----| --- | ------ |
 | rowkey? | number\|string | (no rowkey) | The 'key' parameter for table rendering
-| header? | FormMessage | (no header) | The table header, only for *modal*, the header is not displayed when table is launched from left menu
+| header? | TShowDetails | (no header) | The table header, only for *modal*, the header is not displayed when the table is launched from left menu. The table header contains more detailed information about the table and the action toolbar.
+| headertitle | FormMessage | The title of the table. 
 | columns | TColumns[] | | The columns description
 | cards?  | TColumn[] | | The data is displayed as 'Card'
 | extendable? | TAction | (no expansion) | Table row expansion
-| toolbar? | TableToolBar | (no toolbar) | Toolbar and additional actions like "Add new"
 | summary? | TSummary | (no summary) | Footer with summary |
 | nopaging? | boolean\|number | false | If *true*, the paging footer is not displayed. If *number*, the pagination footer is displayed only if the number of rows is greater than *number*. The *number* is also a page size.
 | nofilter? | boolean | false | if *true*, there is no *filter* entry in the columns header, overwrites the *nofilter* property in the column description
@@ -107,16 +107,16 @@ Pagination footer only displayed if number of rows greater than 10
 ```
 pagination: 10
 ```
-### header, the table header
+### headertitle, the table title
 
-If not defined, the table does not have a header. The header is defined as *FormMessage*.
+If not defined, the table does not have a title. The title is defined as *FormMessage*.
 
 Example<br>
 
 Static header, the localized text
 
 ```YAML
-header:
+headertitle:
   message: listofunits  
 ```
 Localized strings.<br>
@@ -128,7 +128,7 @@ Localized strings.<br>
 Dynamic header, using JS script.
 
 ```YAML
-  header:
+  headertitle:
     js: W.makeheader
 ..
 js: js
@@ -177,6 +177,11 @@ pars:
   - name: ordernumber
     type: int
 ```
+## header, the table header
+
+TShowDetails
+
+
 
 
 

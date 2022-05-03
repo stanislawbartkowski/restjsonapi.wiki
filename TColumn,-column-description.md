@@ -31,13 +31,14 @@ This page describes the format to display a single column in the table
 | nosort? | boolean
 | badge?: | TBadge | | 
 | sum? | boolean  
-| props? | PropsType 
+| props? | PropsType | | Additional properties 
 
 ## fieldtype 
 
 https://github.com/stanislawbartkowski/restjsonapi/wiki/Misc-formats#columnfield-type
 
 Additional action applied when specified
+
 | fieldtype | Action
 | --- | ---- |
 | date | In the column *Search* popup, DatePicker is used
@@ -47,7 +48,7 @@ Additional action applied when specified
 
 ## props, TColumn , PropsType
 
-Additional props assigned to the column.<br>
+Additional properties<br>
 
 https://ant.design/components/table/#Column
 

@@ -24,6 +24,6 @@ https://ant.design/components/form/#API
 | fieldtype | FIELDTYPE | string | https://github.com/stanislawbartkowski/restjsonapi/wiki/Field-Column-type-and-value-type#columnfield-type
 | coltitle? | string \| FormMessage | If not defined, *field* is used as label identifier | Field label, localized string
 | addstyle?: AddStyle | CSS props | (no additional props) 
-| props?: PropsType |
-| iprops?: PropsType |
+| props? | PropsType |
+| iprops? | PropsType |
 

@@ -141,10 +141,10 @@ columns:
 ```
 ## actions, Action column 
      
-
+### Description
 Specifies a column with actions related to a particular row like drilling down to details, removing or modifying an item.
 
-TActions
+###TActions
 
 | Attribute | Value | Default | Description 
 | ---- | ----- | ------ | -----
@@ -152,12 +152,13 @@ TActions
 | actions? | List of TAction | no actions for this row | List of actions available. If list is empty, not actions
 | js | Dynamic list of actions | (static) | List of TAction
 
-TAction, describes a single action
+### TAction, describes a single action
 
 | Attribute | Value | Default | Description
 | ---- | ---- | ----- | ---- |
 | ... | FormMessage | mandatory | The action label, text
 | ... | RestTableParam | (no table) | The result of the action is another RestTableParam displayed in the modal window
+| props | PropsType | (no props) | Additional props assigned to modal windows https://ant.design/components/modal/
 
 For example, a list of products of the product line
 
@@ -170,3 +171,27 @@ For example, a list of products of the product line
 Explanation:
 * **field: actions**  *actions* describe the column title. *coltitle* property can be added to define a different column name
  
+```JS
+  getproductlineaction: function(row) {
+     return { actions: [ 
+         { message: 'products', list: 'productlineproducts', params: { productline : row.productline }  } 
+        ] 
+      }
+  }
+```
+Explanation: 
+  * **actions: [ ... ]** List of actions. List can be empty or undefined
+  * **message: 'products'** FormMessage, the action label
+  * **list: 'productlineproducts'** RestTableParam, in the modal windows *productlineproducts* table is displayed
+  * **params: { productline : row.productline }** Parameters to *productlineproducts* REST/API call
+  * **props: { width: "70%" }** Additional properties applied to modal windows
+<br>
+
+props, modal window properties
+
+https://ant.design/components/modal/
+
+Useful properties
+| Attribute | Value | Default | Description |
+| --- | --- | --- | --- | --- |
+| width | string \| number | 520 | The width of the window, pixels or percentage

@@ -25,9 +25,14 @@ RestTableParam
 
 https://github.com/stanislawbartkowski/restjsonapi/wiki/Table-display-description#resttableparam
 
+* *list* Triggers the table. If *listdef* is not specified then *list* is used as the table definition.
+* *listdef* If *list* is not specified, the dialog format is displayed
+
+If neither *list* nor *listdef* is defined, then the table is displayed and *id* is used as REST/API call and table definition.
+
 | Attribute | Description
 | ---- | ------ |
-| list | Display the table. *list* defines the REST/API call
+| list | Display the table. *list* defines the REST/API call,
 | listdef | If not present, the *list* is used. Defines the format of the table
 
 # Submenu
@@ -56,3 +61,6 @@ menu:
     menus:
     - id: printcustomers
 ```
+
+After clicking the *customers* item, the REST/API *customer* call is launched and *customer* list definition is used.<br>
+After clicking the *emloyees* item, the REST/API *employee* call is launched and *employee* list definition is used.

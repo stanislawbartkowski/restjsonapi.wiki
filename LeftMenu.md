@@ -52,4 +52,7 @@ menu:
   - id: orders
   - id: payments
   - id: testable
+  - title: reports
+    menus:
+    - id: printcustomers
 ```

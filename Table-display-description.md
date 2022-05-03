@@ -145,6 +145,40 @@ Localized string
   departmentsinunits: Departments in unit {0}
 
 ```
+### Extendable, nested table
+
+https://ant.design/components/table/#components-table-demo-nested-table
+
+Allows expand a row and provide more details about the row. For instance: a list of items of the order.
+
+The *extendable* can be a static data or dynamic JS function. The value of *extendable* is another *RestTableParam* data.
+
+Dynamic *extendable*.
+```
+extendable: 
+  jsclick: JS.getexpandorders
+```
+
+```JS
+  getexpandorders: function (row) {
+    return { list: "orderdetails", params: { ordernumber: row.ordernumber } };
+  },
+````
+
+orderdetails.yaml
+```YAML
+proc: SQL
+action: > 
+  with O as (select ordernumber,productcode,quantityordered,priceeach,orderlinenumber from orderdetails
+  join orders using(ordernumber) ) select O.*,products.productname  from O join products using(productcode) 
+  where ordernumber=? order by orderlinenumber
+
+pars:
+  - name: ordernumber
+    type: int
+```
+
+
 
 
 

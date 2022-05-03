@@ -33,7 +33,7 @@ https://github.com/stanislawbartkowski/restjsonapi/wiki/Table-display-descriptio
 # Submenu
 
 | Attribute | Format | Description
-| ----- | ----- | 
+| ----- | ----- |  ---- |
 | title | String is, submenu title | Marks the beginning of the submenu
 | menus | List of \< single menu \> | Defines the submenu content
 

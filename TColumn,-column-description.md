@@ -77,9 +77,8 @@ https://ant.design/components/badge/
 | --- | ------ | ---- |
 | js? | string | Dynamic badge specification. If specified, the JS action is called and the result is expected in TBadge format.
 | title | FormMessage | (not working) Badge title
-| props | PropsType | Bagde properties
+| props | PropsType | Bagde properties https://ant.design/components/badge/#API
 
-*props* contains properties of the badge according to https://ant.design/components/badge/#API
 
 Example:
 Add badge *error* if the balance is less than 0.

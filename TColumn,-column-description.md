@@ -216,5 +216,5 @@ https://ant.design/components/modal/
 Useful properties
 
 | Attribute | Value | Default | Description |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | 
 | width | string \| number | 520 | The width of the window, pixels or percentage

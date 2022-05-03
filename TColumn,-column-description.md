@@ -174,7 +174,11 @@ Explanation:
 ```JS
   getproductlineaction: function(row) {
      return { actions: [ 
-         { message: 'products', list: 'productlineproducts', params: { productline : row.productline }  } 
+         { 
+             message: 'products', 
+             list: 'productlineproducts', 
+             params: { productline : row.productline },  
+             props: { width: "70%" }  } 
         ] 
       }
   }

@@ -10,7 +10,7 @@ Describes the REST/API calls to deliver the data and the display description
 | ------------- |-------------| -----| --- | ------ |
 | list? |  string | | REST/API to deliver data, maps to 'yaml' file in *restdir* directory, can contain path | |
 | params? | (no params) | Record<string, FieldValue> | URL query parameters for *list* REST/API call | params: { id: 5} => maps to ?id=5
-| listdef? | If not defined, *list* i sused | string | REST/API call to fetch table view description. Maps to 'yaml' file in *listdef* directory
+| listdef? | If not defined, *list* is used | string | REST/API call to fetch table view description. Maps to 'yaml' file in *listdef* directory
 | vars? | TRow | | Additional parameters passed to the table, its meaning depends on the context
 | restaction? | string | | Internal
 | method? | HTTPMETHOD | GET |  HTTP method for 'list' call. Possible values: GET/PUT/POST/DELETE.

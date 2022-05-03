@@ -151,7 +151,7 @@ https://ant.design/components/table/#components-table-demo-nested-table
 
 Allows expand a row and provide more details about the row. For instance: a list of items of the order.
 
-The *extendable* can be a static data or dynamic JS function. The value of *extendable* is another *RestTableParam* data.
+The *extendable* can be static data (not useful here) or a dynamic JS function. The value of *extendable* is another *RestTableParam* data.
 
 Dynamic *extendable*.
 ```

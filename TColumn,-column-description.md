@@ -6,11 +6,11 @@ This page describes the format to display a single column in the table
 
 | Field name | Description
 | --- | ---- |
-| number | JSon number |
+| number | JSon number and right aligned |
 | string | JSon string |
 | date | JSon string as a date, format: YYYY-MM-DD
 | boolean | JSon boolean, true/false
-| money | JSon number always displayed having two digits after decimal point
+| money | JSon number always displayed having two digits after decimal point and right aligned
 
 
 ## TColumn description
@@ -31,6 +31,7 @@ This page describes the format to display a single column in the table
 | nosort? | boolean
 | badge?: | TBadge | | 
 | sum? | boolean  
+| props? | PropsType 
 
 ## fieldtype 
 
@@ -42,6 +43,31 @@ Additional action applied when specified
 | date | In the column *Search* popup, DatePicker is used
 | money | Always is displayed as aligned to right margin
 | number | InputNumber is used in the *Search* popup
+
+
+## props, TColumn , PropsType
+
+Additional props assigned to the column.<br>
+
+https://ant.design/components/table/#Column
+
+Some useful values
+
+| Attribute | Value | Default | Description
+| ---- | ---- | ---- | 
+| align | left|right|center | left | Align, for some fieldtype (number, money) is changed to the right
+
+Example:
+```
+  - field: customernumber
+    fieldtype: number
+    props:
+      align: left
+```
+
+
+
+
 
 ## bagde, TBagde
 

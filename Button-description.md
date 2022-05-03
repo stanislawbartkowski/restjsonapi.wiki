@@ -4,8 +4,6 @@ Defines the button to be displayed.
 
 https://ant.design/components/button/
 
-https://ant.design/components/button/#API
-
 
 # Format
 

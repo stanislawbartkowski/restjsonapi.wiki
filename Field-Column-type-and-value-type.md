@@ -10,7 +10,7 @@
 
 # FieldValue
 
-> FieldValue = string | number | boolean | undefined;
+* FieldValue = string | number | boolean | undefined;
 
 | Value | Description
 | --- | ---- |

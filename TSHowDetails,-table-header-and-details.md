@@ -10,5 +10,5 @@ Important: while calling JS function, different values are passed as *row* and *
 | --- | ----- | ----- | ---- |
 | title? | FormMessage | (no title) | The title in header section
 | props? | PropsType | (no props) | Additional properties passed to the widget
-| toolbar | TableToolBar | (no toolbar) | Additional action s
-| collist | ColumnList | (no details section) | Details content
+| toolbar? | TableToolBar | (no toolbar) | Additional action s
+| collist? | ColumnList | (no details section) | Details content

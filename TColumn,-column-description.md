@@ -54,7 +54,7 @@ https://ant.design/components/table/#Column
 Some useful values
 
 | Attribute | Value | Default | Description
-| ---- | ---- | ---- | 
+| ---- | ---- | ---- |  --- |
 | align | left|right|center | left | Align, for some fieldtype (number, money) is changed to the right
 
 Example:

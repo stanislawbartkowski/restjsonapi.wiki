@@ -139,3 +139,34 @@ columns:
      value:
        value: 10 Downing Street
 ```
+## actions, Action column 
+     
+
+Specifies a column with actions related to a particular row like drilling down to details, removing or modifying an item.
+
+TActions
+
+| Attribute | Value | Default | Description 
+| ---- | ----- | ------ | -----
+| dropdown? | true/false | false | If true, the actions are presented as dropdown menu. Otherwise, as a list of link button
+| actions? | List of TAction | no actions for this row | List of actions available. If list is empty, not actions
+| js | Dynamic list of actions | (static) | List of TAction
+
+TAction, describes a single action
+
+| Attribute | Value | Default | Description
+| ---- | ---- | ----- | ---- |
+| ... | FormMessage | mandatory | The action label, text
+| ... | RestTableParam | (no table) | The result of the action is another RestTableParam displayed in the modal window
+
+For example, a list of products of the product line
+
+```YAML
+   - field : actions
+     actions:
+       js : JS.getproductlineaction
+```
+
+Explanation:
+* **field: actions**  *actions* describe the column title. *coltitle* property can be added to define a different column name
+ 

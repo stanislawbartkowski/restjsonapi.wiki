@@ -43,7 +43,7 @@ Useful properties
 | labelCol | number | Defines space occupied by labels
 
 Example:
-``
+```
   fields: 
 ...
   buttons:

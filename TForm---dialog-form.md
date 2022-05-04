@@ -71,7 +71,33 @@ Explanation:
 
 # buttons
 
+## Format 
+
 https://github.com/stanislawbartkowski/restjsonapi/wiki/Button-description
+
+Properties: id, icon and props defines the visual effect of the button
+
+| Property | Format | Default | Description
+| ---- | ----- | ----- | ----- |
+| validate | true/false | false | Activates validation rules for all fields. If any of the validation rules fail, the action is not performed
+| restaction | string | (no action) | Perform the REST/API action and waits for the result
+| method | PUT\|GET\|POST\|DELETE | GET | HTTTP method used for REST/API call.
+| upload | true/false | false | It true, the data entered in the form are send to the server as JSON file. Does not work with GET HTTP method
+| confirm | true/false | false | Additional confirmation question "Are you sure" is displayed. It is recommended for risky actions like deleting something
+
+## Example
+
+```YAML
+buttons: 
+  - id: PRINT
+    validate: true
+    restaction: testtable_submit
+    method: POST 
+    upload: true
+    confirm: true
+    props:
+       type: primary
+```
 
 # formprops
 

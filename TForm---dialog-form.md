@@ -15,7 +15,9 @@ https://ant.design/components/form/
 
 # TField
 
-| Attribute | Format | Default | Description
+## Properties
+
+| Property | Format | Default | Description
 | --- | ---- | --- | --- |
 | field | string | (mandatory) | Field identifier
 | fieldtype | FIELDTYPE | string | https://github.com/stanislawbartkowski/restjsonapi/wiki/Field-Column-type-and-value-type#columnfield-type
@@ -24,17 +26,61 @@ https://ant.design/components/form/
 | props? | PropsType |
 | iprops? | PropsType |
 
-## buttons
+## props 
+
+https://ant.design/components/form/#Form.Item
+
+Properties applied to the particular form field. Allows specifying validation rules.
+
+Useful properties
+
+Useful properties
+| Property | Value | Default | Description
+| ---- | ---- | ---- |
+| required | true/false | false | Marks field as *required*. Important: this property impacts only the visual effect, it does not enforce the rule
+| rules | Validation rules | (no rules) | Validation rules applied to the field
+
+## rules
+
+### Format
+
+https://ant.design/components/form/#Rule
+
+Specifies the validation rules applied to the field.
+
+| Property | Format | Description
+| ---- | ----- | ----- |
+| required | true/false | The field does not contain empty value
+
+### Example, required
+
+```yaml
+fields:
+  - field: customernumber
+    props:
+      required: true
+      rules: 
+      - required: true
+```
+Explanation:
+  * **props required: true** it is not the rule, it impacts only the visual effect
+  * **rules required: true** when submitted and the field is empty, the error message *field is required* is displayed
+ 
+
+
+
+# buttons
 
 https://github.com/stanislawbartkowski/restjsonapi/wiki/Button-description
 
-## formprops
+# formprops
 
 Additional properties applied to the form
 
 https://ant.design/components/form/#API
 
 Useful properties
+
 | Property | Value | Description
 | ---- | ---- | ---- |
 | labelCol | number | Defines space occupied by labels

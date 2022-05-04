@@ -12,9 +12,6 @@ https://ant.design/components/form/
 | formprops | Additional props applied to the form | (no additional props)
 | buttons | List of ButtonAction | (mandatory) | List of buttons
 
-## props
-
-https://ant.design/components/form/#API
 
 # TField
 

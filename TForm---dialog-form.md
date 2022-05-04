@@ -30,3 +30,25 @@ https://ant.design/components/form/#API
 ## buttons
 
 https://github.com/stanislawbartkowski/restjsonapi/wiki/Button-description
+
+## formprops
+
+Additional properties applied to the form
+
+https://ant.design/components/form/#API
+
+Useful properties
+| Property | Value | Description
+| ---- | ---- | ---- |
+| labelCol | number | Defines space occupied by labels
+
+Example:
+``
+  fields: 
+...
+  buttons:
+....
+formpros:
+   labelCol:
+     span: 10
+```

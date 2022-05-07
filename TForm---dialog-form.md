@@ -10,8 +10,13 @@ https://ant.design/components/form/
 | --- | ---- | --- | --- |
 | fields | List of TField | mandatory | List of fields
 | formprops | Additional props applied to the form | (no additional props)
-| buttons | List of ButtonAction | (mandatory) | List of buttons
+| buttons | List of ButtonAction | mandatory, a list of actions to be executed using the data | List of buttons
 
+## buttons
+
+## fields
+
+List of *TField* available in the dialog form. A single TField describes a single field.
 
 # TField
 
@@ -31,8 +36,6 @@ https://ant.design/components/form/
 https://ant.design/components/form/#Form.Item
 
 Properties applied to the particular form field. Allows specifying validation rules.
-
-Useful properties
 
 Useful properties
 | Property | Value | Default | Description
@@ -66,9 +69,6 @@ Explanation:
   * **props required: true** it is not the rule, it impacts only the visual effect
   * **rules required: true** when submitted and the field is empty, the error message *field is required* is displayed
  
-
-
-
 # buttons
 
 ## Format 

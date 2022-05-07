@@ -42,6 +42,7 @@ Useful properties
 | ---- | ---- | ---- | --- | 
 | required | true/false | false | Marks field as *required*. Important: this property impacts only the visual effect, it does not enforce the rule
 | rules | Validation rules | (no rules) | Validation rules applied to the field
+| radio | 
 
 ## rules
 
